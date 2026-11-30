@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocm-rag-vector-db"
+version = "0.1.0"
+description = "Native GPU-Accelerated Vector Search & HNSW Indexing Engine Compiled for AMD ROCm"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["torch>=2.0.0", "numpy>=1.24.0"]

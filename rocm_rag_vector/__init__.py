@@ -1,0 +1,1 @@
+"""ROCm-RAG-Vector: Billion-Scale Nearest Neighbor Search & Embedding Cache\nEngineered for AMD ROCm & PyTorch HIP\n"""\n__version__ = "0.1.0"\n
